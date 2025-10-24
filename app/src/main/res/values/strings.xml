@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Slideshow</string>
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="go">Go</string>
+    <string name="index">Index</string>
+</resources>
